@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium organic oils by Wakem Afya Foods - Eco-Pride Oils. Sustainably sourced, nutrient-rich avocado, sunflower, and macadamia oils.">
+    <title>Eco-Pride Oils | Wakem Afya Foods | Organic Healthy Oils</title>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"></noscript>
+    <link rel="preload" href="images/logo.webp.jpg" as="image">
+    <link rel="preload" href="images/homepagebana.webp.png" as="image">
+    <link rel="stylesheet" href="index.css" media="print" onload="this.media='all'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Critical CSS - Loads immediately */
+        :root {
+            --primary-color: #4a8f29;
+            --secondary-color: #8B4513;
+            --dark-color: #333;
+            --light-color: #f4f4f4;
+            --white: #fff;
+            --footer-bg: #2a2a2a;
+        }
+        
+        header {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo img {
+            width: 180px;
+            height: auto;
+            aspect-ratio: 3/1;
+            transition: opacity 0.3s ease;
+        }
+        
+        .logo img:hover {
+            opacity: 0.9;
+        }
+        
+        .hero {
+            height: 100vh;
+            margin-top: 80px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+    <div class="container header-container">
+        <!-- Logo -->
+        <a href="/" class="logo">
+            <img src="./images/logo.webp.jpg" 
+                 alt="Eco-Pride Oils" 
+                 width="180"
+                 height="60"
+                 loading="eager">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav id="mainNav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#business">Business</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Theme Toggle -->
+        <button id="themeToggle" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-sun" style="display:none;"></i>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+        <div class="container hero-content">
+            <h1 id="hero-heading">Premium Quality Eco-Pride Oils</h1>
+            <p>Wakem Afya Foods brings you the finest, healthiest oils produced with sustainable practices for your family's well-being.</p>
+            <a href="#about" class="btn">Discover More</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about" aria-labelledby="about-heading">
+        <div class="container">
+            <h2 id="about-heading" class="section-title">About Wakem Afya Foods</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Wakem Afya Foods is a leading food processing company dedicated to sourcing, processing and supplying high-quality organic food products. Key products include Eco-processed organic oils under our brand name Eco-Pride oil. We combine traditional knowledge with modern technology to create products that promote health and well-being.</p>
+                    <p>Our company is built on the principles of sustainability, quality, and community empowerment. We are leaders by example through farming and sourcing of raw materials from trusted local farmers who practice eco-friendly agriculture.</p>
+                    <p>Eco-Pride Oils are carefully processed to retain maximum nutritional value while meeting the highest standards of food safety and quality.</p>
+                </div>
+                <div class="about-image">
+                    <img 
+                        src="images/homepagebana.webp.png" 
+                        alt="Our organic oil production facility"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="section-padding" id="mission" aria-labelledby="mission-heading">
+        <div class="container">
+            <h2 id="mission-heading" class="section-title">Our Mission & Vision</h2>
+            <div class="mission-vision">
+                <div class="mission">
+                    <h3>Our Mission</h3>
+                    <p>To craft organic products that preserve nature's essence through sustainable and innovative value addition with care for people, purpose and planet.</p>
+                </div>
+                <div class="vision">
+                    <h3>Our Vision</h3>
+                    <p>To pioneer a future where sustainable value addition venture is entrenched in best practices of eco-manufacturing.</p>
+                    <p>We envision a future where our products contribute significantly to improved public health and sustainable economic development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Section -->
+    <section class="section-padding" id="business" aria-labelledby="business-heading">
+        <div class="container">
+            <h2 id="business-heading" class="section-title">Our Business Focus</h2>
+            <div class="business-content">
+                <div class="business-card">
+                    <h3><i class="fas fa-cogs" aria-hidden="true"></i> Core Activities</h3>
+                    <ul class="business-list">
+                        <li>Organic oil extraction from avocado fruits, sunflower seeds and macadamia nuts</li>
+                        <li>Value addition of fruits and vegetables.</li>
+                        <li>Commercial drying of fruits and vegetables.</li>
+                        <li>Sourcing and supplying of food products.</li>
+                        <li>Value addition to food products.</li>
+                    </ul>
+                </div>
+                <div class="business-card">
+                    <h3><i class="fas fa-bullseye" aria-hidden="true"></i> Business Targets</h3>
+                    <ul class="business-list">
+                        <li><strong>Local Market:</strong> Produce and supply consumable food products nationwide.</li>
+                        <li><strong>Export Market:</strong> Supply premium value-added products internationally.</li>
+                        <li><strong>Manufacturers:</strong> Provide quality raw materials to producers.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story section-padding" id="story" aria-labelledby="story-heading">
+        <div class="container">
+            <h2 id="story-heading" class="section-title">Our Story</h2>
+            <div class="story-content">
+                <p>Wakem Afya Foods was born during the challenging COVID-19 pandemic in 2020. Faced with nationwide lockdown and economic uncertainty, we chose innovation over adversity.</p>
+                <p>We saw an opportunity to create sustainable solutions using local resources. We envisioned to transform farm produce into high-quality eco-friendly products while reducing post-harvest losses.</p>
+                <p>Today, we specialize in sourcing and supplying, value addition of food products, organic oil extraction and commercial food drying services. We are propelled by our mission and vision which is to uplift communities by creating premium products for both local and global markets.</p> 
+                <p>Every Eco-Pride product is crafted with purity, intention, and purpose - turning Kenya's agricultural bounty into sustainable nutrition.</p>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Add contact form section -->
+    <section class="contact-form section-padding" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <form id="wakemContactForm">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" required minlength="10"></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+                <div id="formResponse"></div>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Wakem Afya Foods is committed to producing high-quality, nutritious Eco-Pride Oils through sustainable practices that benefit both consumers and local communities.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#mission">Mission & Vision</a></li>
+                        <li><a href="#business">Business</a></li>
+                        <li><a href="#story">Our Story</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Gatondo, Embu, Kenya</p>
+                        <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+254722850339">+254 722 850339</a></p>
+                        <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:info@ecoprideoils.com">info@ecoprideoils.com</a></p>
+                    </address>
+                    <div class="social-icons" aria-label="Social media links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-logo">
+                <img 
+                    src="./images/logo.webp.jpg" 
+                    alt="Eco-Pride Oils"
+                    width="150"
+                    height="50"
+                    loading="lazy"
+                    decoding="async"
+                    style="filter: brightness(0) invert(1) opacity(0.9);"
+                >
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Wakem Afya Foods (Eco-Pride Oils). All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.querySelector('nav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            const expanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+            mobileMenuBtn.setAttribute('aria-expanded', !expanded);
+            mainNav.classList.toggle('active');
+        });
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Sticky header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            header.classList.toggle('sticky', window.scrollY > 50);
+        });
+        
+        // Current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        
+        // Load non-critical CSS
+        if('loading' in HTMLImageElement.prototype) {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            images.forEach(img => {
+                img.src = img.dataset.src;
+            });
+        }
+    </script>
+    
+</body>
+</html>
